@@ -437,6 +437,13 @@
   @media (max-width: 760px) { .pg-hero { grid-template-columns: 1fr; } .pg-hero .art { max-width: 260px; } .others { grid-template-columns: 1fr; } }
   .others a { display: flex !important; align-items: center; gap: 14px; }
   .others img { width: 48px; height: 48px; object-fit: contain; flex: none; }
+  details.qa { border-top: 1px solid var(--line); padding: 0; }
+  details.qa summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 0; }
+  details.qa summary::-webkit-details-marker { display: none; }
+  details.qa summary h3 { margin: 0; font-size: 16px; }
+  details.qa summary::after { content: "+"; color: var(--star); font-size: 22px; line-height: 1; transition: transform .2s ease; flex: none; }
+  details.qa[open] summary::after { transform: rotate(45deg); }
+  details.qa p { margin: 0 0 18px !important; }
 </style>
 </head>
 <body>
@@ -453,7 +460,7 @@
 <h2>What your child hears</h2><p>The Stellina theme begins on felt piano and music box. After a moment your voice comes in, whispered and close: a few short sentences about breathing slowly and being safe, ending with “Rest well, my little star”.</p><p>Then your voice steps back and the music carries on. It loops seamlessly, so there is no sudden silence, and you can set a timer if you prefer.</p>
 <h2>Why the same routine helps</h2><p>Health services such as the <a href="https://www.nhs.uk/baby/caring-for-a-newborn/helping-your-baby-to-sleep/" rel="noopener" target="_blank">NHS</a> and <a href="https://www.helsenorge.no/barn/sovn-hos-barn/" rel="noopener" target="_blank">Helsenorge</a> recommend a calm, predictable routine before sleep: dim lights, quiet voices and the same steps in the same order. Bedtime makes the last step the same every evening, in the voice your child knows best.</p>
 <h2>How families use Bedtime</h2><ul><li>After bath, teeth and a cuddle, press play and dim the lights.</li><li>Put the phone outside the bed, at a low, comfortable volume.</li><li>When the other parent, a grandparent or a babysitter puts your child to bed, they can play the same routine, in your voice or their own.</li><li>Start it with one tap from the Lock Screen widget or Control Centre.</li></ul>
-<h2>Good to know</h2><div class="qa"><h3>How long does Bedtime play?</h3><p>The Bedtime music is about 15 minutes and loops seamlessly, so it plays for as long as your child needs. You can also set a timer.</p></div><div class="qa"><h3>Can someone else play Bedtime in my voice?</h3><p>Yes. Anyone you invite to your family in Stellina, such as the other parent or a grandparent, can play your child’s universes from their own iPhone.</p></div><div class="qa"><h3>Is Bedtime only for the evening?</h3><p>Bedtime is made for the evening routine. For daytime rest, use Nap, and for the moments your child wakes and needs you close, use Comfort.</p></div>
+<h2>Good to know</h2><details class="qa"><summary><h3>How long does Bedtime play?</h3></summary><p>The Bedtime music is about 15 minutes and loops seamlessly, so it plays for as long as your child needs. You can also set a timer.</p></details><details class="qa"><summary><h3>Can someone else play Bedtime in my voice?</h3></summary><p>Yes. Anyone you invite to your family in Stellina, such as the other parent or a grandparent, can play your child’s universes from their own iPhone.</p></details><details class="qa"><summary><h3>Is Bedtime only for the evening?</h3></summary><p>Bedtime is made for the evening routine. For daytime rest, use Nap, and for the moments your child wakes and needs you close, use Comfort.</p></details>
 <p style="margin-top:16px"><a href="../faq/">All questions about Stellina</a></p>
 <h2>The other universes</h2><div class="others"><a href="../nap/"><img src="../img/el/sol.webp" width="48" height="48" alt="" aria-hidden="true"><span style="display:block"><b>Nap</b><span>Daytime</span></span></a><a href="../comfort/"><img src="../img/el/planet.webp" width="48" height="48" alt="" aria-hidden="true"><span style="display:block"><b>Comfort</b><span>Any time</span></span></a></div>
 <div class="cta"><p>Stellina is coming soon to the App Store, for iPhone. The first seven days are free.</p><a class="btn btn-primary" href="../#download">Tell me when it’s out</a></div></div></main>

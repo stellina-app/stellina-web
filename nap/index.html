@@ -437,6 +437,13 @@
   @media (max-width: 760px) { .pg-hero { grid-template-columns: 1fr; } .pg-hero .art { max-width: 260px; } .others { grid-template-columns: 1fr; } }
   .others a { display: flex !important; align-items: center; gap: 14px; }
   .others img { width: 48px; height: 48px; object-fit: contain; flex: none; }
+  details.qa { border-top: 1px solid var(--line); padding: 0; }
+  details.qa summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 0; }
+  details.qa summary::-webkit-details-marker { display: none; }
+  details.qa summary h3 { margin: 0; font-size: 16px; }
+  details.qa summary::after { content: "+"; color: var(--star); font-size: 22px; line-height: 1; transition: transform .2s ease; flex: none; }
+  details.qa[open] summary::after { transform: rotate(45deg); }
+  details.qa p { margin: 0 0 18px !important; }
 </style>
 </head>
 <body>
@@ -453,7 +460,7 @@
 <h2>What your child hears</h2><p>Warm, soft music made for daytime rest, lighter than Bedtime. Your voice says only a few whispered words at the start and in the quiet parts, and then lets the music do the rest.</p>
 <h2>A familiar sound, wherever the nap happens</h2><p>Naps rarely happen in the same place every day. With Premium, the audio is saved on your iPhone, so Nap plays without a connection: on a pram walk, in the car, on a plane or at a grandparent’s house. The room changes. The sound does not.</p>
 <h2>How families use Nap</h2><ul><li>Start Nap in the same way before every nap, so it becomes a signal to rest.</li><li>Hand it over: a grandparent or babysitter can play Nap in your voice from their own iPhone when they join your family in Stellina.</li><li>Set a timer that fits your child’s usual nap, or let the music loop.</li></ul>
-<h2>Good to know</h2><div class="qa"><h3>Does Nap work without a connection?</h3><p>Yes. With Premium, the audio that has been made is saved on your iPhone and plays offline.</p></div><div class="qa"><h3>How is Nap different from Bedtime?</h3><p>Nap has its own warmer, lighter music and fewer words, made for rest in the middle of the day. Bedtime is the calmer, slower evening routine.</p></div><div class="qa"><h3>Can I use Nap several times a day?</h3><p>Yes, as often as you need. There is no limit on how many times you play your child’s universes.</p></div>
+<h2>Good to know</h2><details class="qa"><summary><h3>Does Nap work without a connection?</h3></summary><p>Yes. With Premium, the audio that has been made is saved on your iPhone and plays offline.</p></details><details class="qa"><summary><h3>How is Nap different from Bedtime?</h3></summary><p>Nap has its own warmer, lighter music and fewer words, made for rest in the middle of the day. Bedtime is the calmer, slower evening routine.</p></details><details class="qa"><summary><h3>Can I use Nap several times a day?</h3></summary><p>Yes, as often as you need. There is no limit on how many times you play your child’s universes.</p></details>
 <p style="margin-top:16px"><a href="../faq/">All questions about Stellina</a></p>
 <h2>The other universes</h2><div class="others"><a href="../bedtime/"><img src="../img/el/maane.webp" width="48" height="48" alt="" aria-hidden="true"><span style="display:block"><b>Bedtime</b><span>Evening</span></span></a><a href="../comfort/"><img src="../img/el/planet.webp" width="48" height="48" alt="" aria-hidden="true"><span style="display:block"><b>Comfort</b><span>Any time</span></span></a></div>
 <div class="cta"><p>Stellina is coming soon to the App Store, for iPhone. The first seven days are free.</p><a class="btn btn-primary" href="../#download">Tell me when it’s out</a></div></div></main>

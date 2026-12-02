@@ -437,6 +437,13 @@
   @media (max-width: 760px) { .pg-hero { grid-template-columns: 1fr; } .pg-hero .art { max-width: 260px; } .others { grid-template-columns: 1fr; } }
   .others a { display: flex !important; align-items: center; gap: 14px; }
   .others img { width: 48px; height: 48px; object-fit: contain; flex: none; }
+  details.qa { border-top: 1px solid var(--line); padding: 0; }
+  details.qa summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 0; }
+  details.qa summary::-webkit-details-marker { display: none; }
+  details.qa summary h3 { margin: 0; font-size: 16px; }
+  details.qa summary::after { content: "+"; color: var(--star); font-size: 22px; line-height: 1; transition: transform .2s ease; flex: none; }
+  details.qa[open] summary::after { transform: rotate(45deg); }
+  details.qa p { margin: 0 0 18px !important; }
 </style>
 </head>
 <body>
@@ -453,7 +460,7 @@
 <h2>What your child hears</h2><p>Comfort is the shortest and quietest universe. It begins with a soft “shh”, then a few whispered words in your voice: that they are safe and can breathe slowly. After that, only quiet music.</p>
 <h2>When families use Comfort</h2><ul><li>When your child wakes and needs help to settle again.</li><li>After a bad dream, or on a restless day.</li><li>In a new room, on holiday or at a grandparent’s house.</li><li>When you cannot be there yourself, and someone else is putting your child to bed.</li></ul>
 <h2>Quick to reach</h2><p>Comfort is one tap away from the Stellina widget on the Lock Screen and from Control Centre, so you can start it without unlocking your phone or turning on the lights. A Live Activity on the Lock Screen shows that it is playing.</p>
-<h2>Good to know</h2><div class="qa"><h3>Is Comfort meant to replace me?</h3><p>No. Comfort is your voice for the moments you need a hand, or when you cannot be there. Nothing replaces you, and Stellina is made to support you, not to take your place.</p></div><div class="qa"><h3>How fast can I start Comfort?</h3><p>With the Lock Screen widget or the Stellina control in Control Centre, it starts with one tap.</p></div><div class="qa"><h3>My child seems unwell. Should I use Comfort?</h3><p>Stellina is not a medical device. If your child seems unwell or you are worried, contact your doctor or health service.</p></div>
+<h2>Good to know</h2><details class="qa"><summary><h3>Is Comfort meant to replace me?</h3></summary><p>No. Comfort is your voice for the moments you need a hand, or when you cannot be there. Nothing replaces you, and Stellina is made to support you, not to take your place.</p></details><details class="qa"><summary><h3>How fast can I start Comfort?</h3></summary><p>With the Lock Screen widget or the Stellina control in Control Centre, it starts with one tap.</p></details><details class="qa"><summary><h3>My child seems unwell. Should I use Comfort?</h3></summary><p>Stellina is not a medical device. If your child seems unwell or you are worried, contact your doctor or health service.</p></details>
 <p style="margin-top:16px"><a href="../faq/">All questions about Stellina</a></p>
 <h2>The other universes</h2><div class="others"><a href="../bedtime/"><img src="../img/el/maane.webp" width="48" height="48" alt="" aria-hidden="true"><span style="display:block"><b>Bedtime</b><span>Evening</span></span></a><a href="../nap/"><img src="../img/el/sol.webp" width="48" height="48" alt="" aria-hidden="true"><span style="display:block"><b>Nap</b><span>Daytime</span></span></a></div>
 <div class="cta"><p>Stellina is coming soon to the App Store, for iPhone. The first seven days are free.</p><a class="btn btn-primary" href="../#download">Tell me when it’s out</a></div></div></main>
