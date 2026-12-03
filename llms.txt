@@ -3,7 +3,7 @@
 > Stellina is a premium iPhone sleep app for children from two months to six years, made for parents. A parent reads a short text aloud for about a minute, and Stellina uses that voice to whisper a few calm, reassuring sentences over original sleep music. It has three universes: Bedtime (the evening routine), Nap (daytime rest) and Comfort (the moments a child wakes and needs a parent close). Made by Stellina AS in Oslo, Norway. Coming soon to the App Store.
 
 Key facts:
-- Stellina is not a story app and does not read bedtime stories. The words are fixed sentences written by Stellina, whispered and placed in the quiet parts of the music. Parents cannot type their own text.
+- Stellina is not a story app and does not read bedtime stories. The words are fixed sentences written by Stellina, whispered and placed in the quiet parts of the music. Parents can choose a pet name and what the child calls them from fixed lists, but cannot type their own text.
 - All music is original and composed for children's sleep, with one recognisable Stellina theme on felt piano and music box. It loops seamlessly, with an optional timer.
 - The other parent, grandparents and caregivers can join the family and record their own voice. A second parent's voice is included in Premium.
 - Works offline with Premium. Lock Screen and Home Screen widgets, Control Centre and Live Activity.
