@@ -2,6 +2,8 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.classList.add("js")</script>
+<script>document.documentElement.classList.add("js")</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Stellina – The sleep app for children, in your own voice</title>
 <meta name="description" content="Stellina is a premium iPhone sleep app for children from two months to six years. Record your voice once, and it calms your child at bedtime, at nap time and whenever they wake and need you close, over music composed for sleep. Try it free for 7 days.">
@@ -68,7 +70,7 @@
       "name": "Stellina",
       "alternateName": ["Stellina: Baby & Toddler Sleep", "Stellina – words of comfort in your own voice"],
       "description": "A sleep app for children, made for parents. A one-minute recording of a parent's voice becomes calm, reassuring words spoken over original sleep music, in three universes: Bedtime, Nap and Comfort.",
-      "operatingSystem": "iOS 18 or later",
+      "operatingSystem": "iOS 17 or later",
       "availableOnDevice": "iPhone",
       "applicationCategory": "LifestyleApplication",
       "applicationSubCategory": "Sleep",
@@ -84,7 +86,7 @@
         "Comfort: for the moments a child wakes and needs you close",
         "Whispered words placed in the quiet parts of the music",
         "Lock Screen and Home Screen widgets, Control Centre and Live Activity",
-        "Works offline with Premium",
+        "Plays offline",
         "The other parent, grandparents and caregivers can record their own voice",
         "Original sleep music on felt piano and music box",
         "Voice memory: counts every bedtime, nap and comfort moment",
@@ -101,10 +103,10 @@
       "mainEntity": [
         {"@type": "Question", "name": "My child won't sleep. Can Stellina help?", "acceptedAnswer": {"@type": "Answer", "text": "Stellina gives you a calm, consistent bedtime routine in your own voice, the kind of routine health services recommend. It is not a medical treatment. If you are worried about your child's sleep, talk to your health visitor or doctor."}},
         {"@type": "Question", "name": "What is Stellina?", "acceptedAnswer": {"@type": "Answer", "text": "Stellina is a sleep app for children, made for parents. It combines original sleep music with your own voice, recorded once and turned into calm, reassuring words in three universes: Bedtime, Nap and Comfort."}},
-        {"@type": "Question", "name": "How does Stellina use my voice?", "acceptedAnswer": {"@type": "Answer", "text": "You read a short text aloud, in less than a minute. Stellina uses AI to create short, calm sentences in your voice, laid over the music. Every word is written by Stellina, so your voice only ever says what is meant for sleep. Your voice is used only for your family. It is never sold, never used for advertising and never used to train AI models."}},
+        {"@type": "Question", "name": "How does Stellina use my voice?", "acceptedAnswer": {"@type": "Answer", "text": "You read an ordinary evening text aloud for about a minute. Stellina uses AI to create short, calm sentences in your voice, laid over the music. Every word is written by Stellina, so your voice only ever says what is meant for sleep. Your voice is used only for your family. It is never sold, never used for advertising and never used to train AI models."}},
         {"@type": "Question", "name": "What is the difference between Bedtime, Nap and Comfort?", "acceptedAnswer": {"@type": "Answer", "text": "Bedtime is for the evening, Nap for daytime rest and Comfort for any moment your child needs you close. Each universe has its own original music of about 15 minutes, with your voice speaking short, reassuring sentences in the quiet moments. The music loops seamlessly, so it plays for as long as your child needs."}},
         {"@type": "Question", "name": "How much does Stellina cost?", "acceptedAnswer": {"@type": "Answer", "text": "The first seven days are free. After that Stellina Premium is €79.99 a year or €14.99 a month, and the App Store shows the price in your currency. On the yearly plan that is about €0.22 a day. Used three times a day, for a nap, at bedtime and when your child wakes, it comes to about 7 cents each time. Without a subscription you can still play the short First evening preview."}},
-        {"@type": "Question", "name": "Which devices does Stellina work on?", "acceptedAnswer": {"@type": "Answer", "text": "Stellina is for iPhone with iOS 18 or later. Versions for other phones are on the way."}},
+        {"@type": "Question", "name": "Which devices does Stellina work on?", "acceptedAnswer": {"@type": "Answer", "text": "Stellina is for iPhone with iOS 17 or later."}},
         {"@type": "Question", "name": "Is my child's data safe?", "acceptedAnswer": {"@type": "Answer", "text": "Your recording is encrypted and used only to create the voice in your child's universe. Data is stored in the EU and handled under GDPR by Stellina AS in Oslo, Norway."}}
       ]
     }
@@ -329,7 +331,7 @@
   @media (max-width: 960px) { .faq { grid-template-columns: 1fr; } }
   footer { border-top: 1px solid var(--line); padding-block: var(--space-6) calc(var(--space-6) + env(safe-area-inset-bottom, 0px)); color: var(--ink-faint); font-size: 12px; background: rgba(5, 11, 31, .8); }
   footer .wrap { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-6); justify-content: space-between; }
-  footer nav { display: flex; gap: var(--space-5); }
+  footer nav { display: flex; flex-wrap: wrap; gap: var(--space-3) var(--space-5); }
   footer a { color: var(--ink-muted); text-decoration: none; }
   footer a:hover { color: var(--ink); }
 
@@ -411,6 +413,141 @@
   @media (max-width: 960px) { .trust { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 560px) { .trust { grid-template-columns: 1fr; } }
 </style>
+<style>
+  /* December redesign: clearer hero, real steps, distinct sections, a little sparkle */
+  .center { text-align: center; margin-inline: auto; align-items: center; }
+  .center .lede { margin-inline: auto; }
+  .head.center { max-width: 760px; }
+  .hero { padding-block: clamp(36px, 6vw, 84px) clamp(56px, 8vw, 104px); }
+  .hero h1 { font-size: clamp(40px, 5.4vw, 72px); line-height: 1.02; }
+  .hero h1 em { display: block; }
+  .quick { list-style: none; padding: 0; margin: var(--space-5) 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .quick li { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px 7px 7px; border-radius: 999px; border: 1px solid var(--line-strong); background: rgba(11, 22, 49, .6); font-size: 13.5px; color: var(--ink); }
+  .quick span { display: inline-flex; width: 22px; height: 22px; border-radius: 50%; align-items: center; justify-content: center; background: var(--star); color: #1a1406; font-size: 12px; font-weight: 700; }
+  .hero-visual { position: relative; justify-self: center; width: min(330px, 100%); }
+  .halo { position: absolute; inset: -18% -30%; background: radial-gradient(closest-side, rgba(244, 210, 122, .22), rgba(53, 96, 240, .12) 55%, transparent 75%); filter: blur(10px); animation: breathe 7s ease-in-out infinite; }
+  @keyframes breathe { 50% { transform: scale(1.07); opacity: .75; } }
+  .hero-visual .phone { position: relative; width: 100%; }
+  .whispers { position: absolute; inset: 0; pointer-events: none; }
+  .wh { position: absolute; margin: 0; display: flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 16px; font-family: var(--font-display); font-style: italic; font-size: 15px; line-height: 1.25; color: var(--ink); white-space: nowrap;
+    background: rgba(9, 18, 44, .82); border: 1px solid rgba(244, 210, 122, .45); box-shadow: 0 8px 30px rgba(0,0,0,.45), 0 0 24px rgba(244, 210, 122, .18); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    opacity: 0; animation: whisper 9s ease-in-out infinite; }
+  .wh i { width: 7px; height: 7px; border-radius: 50%; background: var(--star); box-shadow: 0 0 10px var(--star); flex: none; }
+  .wh1 { top: 20%; left: -34%; } .wh2 { top: 46%; right: -30%; animation-delay: 3s; } .wh3 { top: 72%; left: -26%; animation-delay: 6s; }
+  @keyframes whisper { 0% { opacity: 0; transform: translateY(8px); } 8%, 30% { opacity: 1; transform: none; } 40%, 100% { opacity: 0; transform: translateY(-6px); } }
+
+  .statement { text-align: center; background: linear-gradient(90deg, rgba(244,210,122,.05), rgba(53,96,240,.10), rgba(244,210,122,.05)); }
+  .statement p { margin-inline: auto; }
+
+  .band-panel { background: linear-gradient(180deg, rgba(19, 33, 74, .0), rgba(19, 33, 74, .55) 18%, rgba(19, 33, 74, .55) 82%, rgba(19, 33, 74, 0)); }
+  .band-violet { background: radial-gradient(70% 60% at 50% 40%, rgba(120, 90, 210, .22), transparent 70%); }
+  .band-gold { background: radial-gradient(60% 55% at 50% 30%, rgba(244, 210, 122, .10), transparent 70%), linear-gradient(180deg, transparent, rgba(11, 22, 49, .6) 30%, rgba(11, 22, 49, .6) 70%, transparent); }
+  h2.display { font-size: clamp(30px, 3.6vw, 48px); }
+  h2.display em { display: block; }
+
+  /* five steps */
+  .flow { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--space-4); counter-reset: f; }
+  .fstep { display: flex; flex-direction: column; gap: 6px; }
+  .fshot { border-radius: 26px; padding: 5px; background: linear-gradient(160deg, #26345f, #0a1430 45%, #141f44); box-shadow: var(--lift), 0 0 0 1px var(--line-strong); margin-bottom: var(--space-3); transition: transform .4s cubic-bezier(.2,.7,.2,1); }
+  .fshot img { display: block; width: 100%; height: auto; border-radius: 21px; }
+  .fstep:hover .fshot { transform: translateY(-6px); }
+  .fnum { margin: 0; font-size: 10.5px; letter-spacing: .2em; text-transform: uppercase; color: var(--star); font-weight: 600; }
+  .fstep h3 { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: 20px; line-height: 1.15; }
+  .fstep p:last-child { margin: 0; color: var(--ink-muted); font-size: 13.5px; line-height: 1.45; }
+  .fdone .fshot { background: linear-gradient(160deg, #8a6a24, #2a2210 40%, #4a3a16); box-shadow: var(--lift), 0 0 40px rgba(244, 210, 122, .25); }
+
+  /* voice duo */
+  .duo { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-5); align-items: stretch; }
+  .hear { border: 1px solid rgba(244, 210, 122, .35); border-radius: var(--radius-xl); padding: clamp(24px, 4vw, 44px); background: radial-gradient(90% 80% at 80% 0%, rgba(244, 210, 122, .10), transparent 60%), rgba(11, 22, 49, .78); box-shadow: var(--lift); }
+  .script .note, .hear .note { color: var(--ink-faint); font-size: 13px; margin: var(--space-4) 0 0; }
+  .lines { font-size: clamp(19px, 1.9vw, 24px); }
+  .tabs { display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; border: 1px solid var(--line-strong); margin: var(--space-4) 0 var(--space-4); background: rgba(5, 11, 31, .5); }
+  .tabs button { border: 0; background: transparent; color: var(--ink-muted); font: 500 13px/1 var(--font-sans); padding: 9px 14px; border-radius: 999px; cursor: pointer; }
+  .tabs button[aria-selected="true"] { background: var(--star); color: #1a1406; }
+  .said { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  .said li { font-family: var(--font-display); font-style: italic; font-size: clamp(19px, 1.9vw, 24px); line-height: 1.3; opacity: 0; transform: translateY(6px); animation: said .6s ease forwards; }
+  .said li::before { content: "“"; color: var(--star); } .said li::after { content: "”"; color: var(--star); }
+  .said li:nth-child(2) { animation-delay: .15s; } .said li:nth-child(3) { animation-delay: .3s; } .said li:nth-child(4) { animation-delay: .45s; } .said li:nth-child(5) { animation-delay: .6s; }
+  @keyframes said { to { opacity: 1; transform: none; } }
+
+  /* universes as links */
+  a.uni { text-decoration: none; color: inherit; transition: transform .4s cubic-bezier(.2,.7,.2,1), box-shadow .4s ease; }
+  a.uni:hover { transform: translateY(-6px); box-shadow: 0 30px 70px rgba(0,0,0,.5), 0 0 40px rgba(169, 140, 240, .18); }
+  .uni .more { display: inline-block; margin-top: 10px; font-size: 13px; color: var(--star); }
+  .uni--nap .more { color: var(--universe-nap); } .uni--comfort .more { color: var(--universe-comfort); }
+  .music { text-align: center; margin-inline: auto; }
+
+  /* real life */
+  .life { display: grid; grid-template-columns: 300px 1fr; gap: clamp(32px, 6vw, 88px); align-items: center; }
+  .life .phone.shot { width: 100%; }
+  .feats { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3); }
+  .feats li { display: grid; grid-template-columns: 22px 1fr; column-gap: 12px; row-gap: 2px; padding: var(--space-4); border: 1px solid var(--line); border-radius: var(--radius-lg); background: rgba(11, 22, 49, .65); }
+  .feats svg { grid-row: span 2; width: 20px; height: 20px; margin-top: 2px; fill: none; stroke: var(--star); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .feats b { font-family: var(--font-display); font-weight: 400; font-size: 18px; line-height: 1.2; }
+  .feats span { color: var(--ink-muted); font-size: 13.5px; line-height: 1.45; }
+
+  /* compare */
+  .vs { display: grid; grid-template-columns: 1fr 1.15fr; gap: var(--space-4); max-width: 900px; margin: 0 auto; align-items: center; }
+  .vs-col { border-radius: var(--radius-xl); padding: clamp(20px, 3vw, 32px); }
+  .vs-col.them { border: 1px solid var(--line); background: rgba(5, 11, 31, .5); }
+  .vs-col.us { border: 1px solid rgba(244, 210, 122, .5); background: radial-gradient(90% 80% at 100% 0%, rgba(244, 210, 122, .12), transparent 60%), rgba(19, 33, 74, .85); box-shadow: 0 0 50px rgba(244, 210, 122, .12), var(--lift); padding-block: clamp(28px, 4vw, 44px); }
+  .vs-title { display: flex; align-items: center; gap: 10px; margin: 0 0 var(--space-4); font-size: 11px; letter-spacing: .22em; text-transform: uppercase; font-weight: 600; color: var(--ink-faint); }
+  .vs-col.us .vs-title { color: var(--star); }
+  .vs-title img { border-radius: 6px; }
+  .vs dl { margin: 0; display: grid; }
+  .vs dl div { display: grid; grid-template-columns: 84px 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
+  .vs dt { color: var(--ink-faint); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding-top: 3px; }
+  .vs dd { margin: 0; font-size: 15px; }
+  .vs .them dd { color: var(--ink-muted); }
+  .vs .us dd { color: var(--ink); font-family: var(--font-display); font-size: 19px; line-height: 1.25; }
+
+  /* pricing */
+  .cur { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 0 auto var(--space-6); padding: 5px; width: fit-content; max-width: 100%; border-radius: 999px; border: 1px solid var(--line-strong); background: rgba(5, 11, 31, .6); }
+  .cur button { border: 0; background: transparent; color: var(--ink-muted); font: 500 13px/1 var(--font-sans); padding: 10px 14px; border-radius: 999px; cursor: pointer; transition: background .2s ease, color .2s ease; }
+  .cur button[aria-checked="true"] { background: linear-gradient(135deg, #f7dc93, #e0b75a); color: #1a1406; box-shadow: 0 0 18px rgba(244, 210, 122, .4); }
+  .price-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 5vw, 64px); align-items: start; max-width: 980px; margin: 0 auto; }
+  .pricing .wrap { display: block; }
+  .pr span { transition: opacity .25s ease; }
+  .fp { width: 100%; border-collapse: collapse; font-size: 14px; border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; background: rgba(11, 22, 49, .7); }
+  .fp th, .fp td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: center; }
+  .fp tbody th { text-align: left; font-weight: 400; color: var(--ink); }
+  .fp thead th { font-size: 10.5px; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-faint); font-weight: 500; }
+  .fp td { color: var(--ink-faint); }
+  .fp .pm { color: var(--star); }
+  .fp tr:last-child th, .fp tr:last-child td { border-bottom: 0; }
+  .trial { margin-top: var(--space-4); }
+
+  /* scroll reveal */
+  .js .reveal { opacity: 0; transform: translateY(22px); transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); }
+  .js .reveal.in { opacity: 1; transform: none; }
+  .flow .fstep:nth-child(2) { transition-delay: .08s; } .flow .fstep:nth-child(3) { transition-delay: .16s; } .flow .fstep:nth-child(4) { transition-delay: .24s; } .flow .fstep:nth-child(5) { transition-delay: .32s; } .flow .fstep:nth-child(6) { transition-delay: .4s; }
+
+  @media (max-width: 1100px) { .flow { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6) var(--space-4); } }
+  @media (max-width: 960px) {
+    .duo, .vs, .price-grid, .life { grid-template-columns: 1fr; }
+    .life .phone.shot { width: min(240px, 70%); margin: 0 auto; }
+    .wh1 { left: -12%; } .wh2 { right: -12%; } .wh3 { left: -8%; }
+    .universes { grid-template-columns: repeat(3, minmax(240px, 1fr)); }
+  }
+  @media (max-width: 640px) {
+    .flow { grid-template-columns: repeat(6, 62%); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 12px; margin-inline: calc(-1 * max(20px, 4vw)); padding-inline: max(20px, 4vw); }
+    .fstep { scroll-snap-align: center; }
+    .feats { grid-template-columns: 1fr; }
+    .hero-visual { width: min(250px, 72%); margin-top: var(--space-4); }
+    .wh { font-size: 13px; padding: 7px 11px; }
+    .wh1 { left: -20%; } .wh2 { right: -22%; } .wh3 { left: -16%; }
+    .vs dl div { grid-template-columns: 70px 1fr; }
+    .cur button { padding: 9px 11px; font-size: 12.5px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .wh { opacity: 1; position: static; margin-top: 8px; } .whispers { position: static; } .js .reveal { opacity: 1; transform: none; } .said li { opacity: 1; transform: none; } }
+
+  .voice .wrap { display: block; }
+  .hero { overflow-x: clip; }
+  .said[hidden] { display: none; }
+  .fp { border-collapse: separate; border-spacing: 0; }
+  .statement { background: linear-gradient(90deg, rgba(53,96,240,.06), rgba(53,96,240,.16), rgba(53,96,240,.06)); }
+  .wh1 { top: 37%; left: -36%; } .wh2 { top: 56%; right: -32%; } .wh3 { top: 80%; left: -30%; }
+</style>
 </head>
 <body>
 <canvas id="sky" aria-hidden="true"></canvas>
@@ -427,6 +564,7 @@
     <div class="wrap">
       <a class="brand" href="#top" aria-label="Stellina home"><img src="img/app-icon.webp" width="30" height="30" alt="">Stellina</a>
       <nav class="nav-links" aria-label="Main">
+        <a href="#how-it-works">How it works</a>
         <a href="#universes">Universes</a>
         <a href="#pricing">Pricing</a>
         <a href="faq/">FAQ</a>
@@ -443,235 +581,280 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap">
         <div>
-          <img class="hero-icon rise" src="img/app-icon.webp" width="76" height="76" alt="Stellina app icon: a golden star in a midnight sky">
-          <p class="eyebrow rise">Your voice, over their sleep music · for iPhone</p>
-          <h1 class="display rise d1" id="hero-title">The sleep app built around the voice they <em>trust most.</em></h1>
-          <p class="lede rise d2">Read aloud for one minute. Stellina learns your voice and uses it to say the calm, reassuring words your child needs to hear, at bedtime, at nap time and whenever they wake and need you close, over music composed for sleep.</p>
+          <p class="eyebrow rise">A sleep app for iPhone · in your own voice</p>
+          <h1 class="display rise d1" id="hero-title">Your voice helps them <em>fall asleep.</em></h1>
+          <p class="lede rise d2">Read aloud for one minute. Stellina turns your voice into a few calm, loving words, whispered over original sleep music, at bedtime, at nap time and whenever your child needs you close.</p>
+          <ol class="quick rise d2" aria-label="Stellina in three steps">
+            <li><span>1</span>Record your voice once</li>
+            <li><span>2</span>Choose Bedtime, Nap or Comfort</li>
+            <li><span>3</span>Press play</li>
+          </ol>
           <div class="hero-cta rise d3" id="download">
             <a class="btn btn-primary appstore" href="#">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>
               <span>Coming soon to the App Store</span>
             </a>
-            <a class="btn btn-secondary" href="#how-it-works">See how it works</a>
+            <a class="btn btn-secondary" href="#how-it-works">See the five steps</a>
           </div>
-          <p class="hero-meta rise d3">Coming soon · 7 days free · then €79.99 a year or €14.99 a month · for iPhone with iOS 18 or later</p>
+          <p class="hero-meta rise d3">7 days free · the first evening of Bedtime is free · for iPhone with iOS 17 or later</p>
         </div>
 
-        <figure class="phone shot rise d2"><img src="img/app-home.webp" width="640" height="1387" alt="The Stellina home screen: Bedtime recommended now, with Bedtime, Nap and Comfort below"></figure>
+        <div class="hero-visual rise d2">
+          <div class="halo" aria-hidden="true"></div>
+          <figure class="phone shot"><img src="img/app-home.webp" width="640" height="1387" alt="The Stellina home screen with Bedtime, Nap and Comfort"></figure>
+          <div class="whispers" aria-label="Examples of what your voice says">
+            <p class="wh wh1"><i aria-hidden="true"></i>“It’s bedtime now, sweetheart.”</p>
+            <p class="wh wh2"><i aria-hidden="true"></i>“Mummy loves you, Elliot.”</p>
+            <p class="wh wh3"><i aria-hidden="true"></i>“Goodnight, my little star.”</p>
+          </div>
+        </div>
       </div>
     </section>
 
     <section class="statement" aria-label="Why Stellina">
       <div class="wrap">
-        <p><span>You’ve rocked, hummed and whispered every song you know.</span> Stellina keeps your voice in the room – so the calm stays, even when you step out.</p>
+        <p><span>You’ve rocked, hummed and whispered every song you know.</span> Stellina keeps your voice in the room, so the calm stays, even when you step out.</p>
       </div>
     </section>
 
-    <section class="band" id="how-it-works" aria-labelledby="how-title">
+    <section class="band band-panel" id="how-it-works" aria-labelledby="how-title">
       <div class="wrap">
-        <div class="head">
+        <div class="head center reveal">
           <p class="eyebrow">How it works</p>
-          <h2 class="display" id="how-title">A universe in about a minute.</h2>
-          <p class="lede">Four calm steps. You read a few lines aloud – Stellina does the rest.</p>
+          <h2 class="display" id="how-title">Five calm steps. <em>One minute of reading.</em></h2>
+          <p class="lede">This is exactly what you see in the app. When you are done, Stellina builds your child’s universe in about a minute.</p>
         </div>
-        <ol class="steps">
-          <li class="step">
-            <div class="stars" aria-hidden="true"><svg class="on now" width="14" height="14"><use href="#s4"/></svg><svg width="10" height="10"><use href="#s4"/></svg><svg width="10" height="10"><use href="#s4"/></svg><svg width="10" height="10"><use href="#s4"/></svg></div>
-            <p class="eyebrow">Step 1 of 4</p>
-            <h3>Who is this universe for?</h3>
-            <p>Your child’s first name, when they were born – and who you are to them.</p>
+        <ol class="flow">
+          <li class="fstep reveal">
+            <div class="fshot"><img src="img/step-1-name.webp" width="480" height="1040" alt="Step 1 of 5: Who is this universe for? Child’s first name and birth month" loading="lazy"></div>
+            <p class="fnum">Step 1 of 5</p>
+            <h3>Who is it for?</h3>
+            <p>Your child’s first name and birth month.</p>
           </li>
-          <li class="step">
-            <div class="stars" aria-hidden="true"><svg class="on" width="10" height="10"><use href="#s4"/></svg><svg class="on now" width="14" height="14"><use href="#s4"/></svg><svg width="10" height="10"><use href="#s4"/></svg><svg width="10" height="10"><use href="#s4"/></svg></div>
-            <p class="eyebrow">Step 2 of 4</p>
-            <h3>Choose the language*</h3>
-            <p>The language your child will hear you speak, every time.</p>
+          <li class="fstep reveal">
+            <div class="fshot"><img src="img/step-2-language.webp" width="480" height="1040" alt="Step 2 of 5: Your language, a list of languages" loading="lazy"></div>
+            <p class="fnum">Step 2 of 5</p>
+            <h3>Your language</h3>
+            <p>The language you speak together. Stellina speaks 20.</p>
           </li>
-          <li class="step">
-            <div class="stars" aria-hidden="true"><svg class="on" width="10" height="10"><use href="#s4"/></svg><svg class="on" width="10" height="10"><use href="#s4"/></svg><svg class="on now" width="14" height="14"><use href="#s4"/></svg><svg width="10" height="10"><use href="#s4"/></svg></div>
-            <p class="eyebrow">Step 3 of 4</p>
-            <h3>Record your voice</h3>
-            <p>Each word lights up in turn, so you know when to speak and how slowly.</p>
+          <li class="fstep reveal">
+            <div class="fshot"><img src="img/step-3-naming.webp" width="480" height="1040" alt="Step 3 of 5: How should your voice sound? What the child calls you and your pet name" loading="lazy"></div>
+            <p class="fnum">Step 3 of 5</p>
+            <h3>How you sound</h3>
+            <p>What your child calls you, and your pet name for them. Change it any time in Profile.</p>
           </li>
-          <li class="step">
-            <div class="stars" aria-hidden="true"><svg class="on" width="10" height="10"><use href="#s4"/></svg><svg class="on" width="10" height="10"><use href="#s4"/></svg><svg class="on" width="10" height="10"><use href="#s4"/></svg><svg class="on now" width="14" height="14"><use href="#s4"/></svg></div>
-            <p class="eyebrow">Step 4 of 4</p>
+          <li class="fstep reveal">
+            <div class="fshot"><img src="img/step-4-record.webp" width="480" height="1040" alt="Step 4 of 5: Your voice. Read the text aloud while each word lights up" loading="lazy"></div>
+            <p class="fnum">Step 4 of 5</p>
+            <h3>Read aloud</h3>
+            <p>An ordinary evening text. Follow the word that lights up, for at least 30 seconds.</p>
+          </li>
+          <li class="fstep reveal">
+            <div class="fshot"><img src="img/step-5-listen.webp" width="480" height="1040" alt="Step 5 of 5: Listen to your recording before you use it" loading="lazy"></div>
+            <p class="fnum">Step 5 of 5</p>
+            <h3>Listen first</h3>
+            <p>Does it sound like you? You can create your voice three times.</p>
+          </li>
+          <li class="fstep fdone reveal">
+            <div class="fshot"><img src="img/step-building.webp" width="480" height="1040" alt="Building Elliot’s universe. This usually takes about a minute" loading="lazy"></div>
+            <p class="fnum">Then</p>
             <h3>Their universe is built</h3>
-            <p>Stellina learns your voice and builds a familiar place to fall asleep – made for one child.</p>
+            <p>Bedtime, Nap and Comfort, in your voice, in about a minute.</p>
           </li>
         </ol>
-        <p class="fine">* Stellina is available in English, Norwegian, Swedish, Danish, Finnish, German, Dutch, French, Italian, Spanish, Portuguese, Polish, Turkish, Arabic, Hebrew, Hindi, Japanese, Korean and Chinese.</p>
       </div>
     </section>
 
     <section class="band voice" aria-labelledby="voice-title">
       <div class="wrap">
-        <div>
+        <div class="head center reveal">
           <p class="eyebrow">Your voice</p>
-          <h2 class="display" id="voice-title" style="margin-top:12px">The safest sound your child knows.</h2>
-          <ul class="points">
-            <li><svg width="14" height="14" aria-hidden="true"><use href="#s4"/></svg><span><b>Your voice, not a stranger’s.</b> Calm and close, laid gently over the music.</span></li>
-            <li><svg width="14" height="14" aria-hidden="true"><use href="#s4"/></svg><span><b>Words that make them feel safe.</b> Short, calm sentences written for sleep.</span></li>
-            <li><svg width="14" height="14" aria-hidden="true"><use href="#s4"/></svg><span><b>There, even when you’re not.</b> For grandparents, the babysitter or a weekend away.</span></li>
+          <h2 class="display" id="voice-title">You read one text. <em>They hear you, every time.</em></h2>
+        </div>
+        <div class="duo">
+          <div class="script reveal">
+            <p class="eyebrow">What you read, once</p>
+            <p class="lines" id="lines">Hello. I’m going to read a little, calm and clear.<br>It’s evening, and the house is growing quiet.<br>The lamp in the window glows warm and golden.<br>I take a deep breath and slowly let it go.</p>
+            <div class="rec"><i aria-hidden="true"></i><span>Tap once to start. No need to hold.</span></div>
+            <p class="note">This text only teaches Stellina your voice. It is never played to your child.</p>
+          </div>
+          <div class="hear reveal">
+            <p class="eyebrow">What they hear, whispered over the music</p>
+            <div class="tabs" role="tablist" aria-label="Universe">
+              <button role="tab" aria-selected="true" data-u="b">Bedtime</button>
+              <button role="tab" aria-selected="false" data-u="n">Nap</button>
+              <button role="tab" aria-selected="false" data-u="c">Comfort</button>
+            </div>
+            <ul class="said" data-u="b"><li>It’s bedtime now, sweetheart.</li><li>Mummy loves you, Elliot.</li><li>You’re so brave.</li><li>Slow, soft breaths.</li><li>Goodnight, my little star.</li></ul>
+            <ul class="said" data-u="n" hidden><li>Nap time, sweetheart.</li><li>You are loved.</li><li>Cosy and warm.</li><li>Heavy eyes now.</li><li>Sleep well, my little star.</li></ul>
+            <ul class="said" data-u="c" hidden><li>Mummy loves you, sweetheart.</li><li>You’re so strong.</li><li>Slow, sleepy breaths.</li><li>Close your eyes again.</li><li>You’re my whole heart.</li></ul>
+            <p class="note">Every word is written by Stellina, with the names you choose. Less voice is the default; More voice adds a few more sentences in the first minutes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-violet" id="universes" aria-labelledby="uni-title">
+      <div class="wrap">
+        <div class="head center reveal">
+          <p class="eyebrow">Three sleep universes</p>
+          <h2 class="display" id="uni-title">One for every moment <em>they need you.</em></h2>
+          <p class="lede">Each has its own original music and its own words. The music loops until you stop it, and the timer is up to you.</p>
+        </div>
+        <div class="universes">
+          <a class="uni uni--night reveal" href="bedtime/">
+            <div class="sky"><img src="img/universe-bedtime-v2.webp" width="700" height="949" alt="Bedtime: a crescent moon above soft clouds" loading="lazy"></div>
+            <div class="txt"><span class="chip">Evening</span><h3>Bedtime</h3><p>The same calm evening, every evening, ending with “Goodnight, my little star”.</p><span class="more">Read more</span></div>
+          </a>
+          <a class="uni uni--nap reveal" href="nap/">
+            <div class="sky"><img src="img/universe-nap-v2.webp" width="700" height="949" alt="Nap: a warm sun glowing over golden clouds" loading="lazy"></div>
+            <div class="txt"><span class="chip">Daytime</span><h3>Nap</h3><p>Warmer, lighter music and fewer words, for rest in the middle of the day.</p><span class="more">Read more</span></div>
+          </a>
+          <a class="uni uni--comfort reveal" href="comfort/">
+            <div class="sky"><img src="img/universe-comfort-v2.webp" width="700" height="1003" alt="Comfort: a violet planet in a starry purple sky" loading="lazy"></div>
+            <div class="txt"><span class="chip">Any time</span><h3>Comfort</h3><p>Short and quiet, for when they wake and need you close. One tap from the Lock Screen.</p><span class="more">Read more</span></div>
+          </a>
+        </div>
+        <p class="music reveal">All music is original and composed for sleep: one recognisable Stellina theme on felt piano and music box, carried through all three universes.</p>
+      </div>
+    </section>
+
+    <section class="band" id="in-the-app" aria-labelledby="app-title">
+      <div class="wrap life">
+        <figure class="phone shot reveal"><img src="img/app-lockscreen.webp" width="640" height="1391" alt="Stellina playing Nap from the Lock Screen" loading="lazy"></figure>
+        <div>
+          <div class="head reveal">
+            <p class="eyebrow">Made for real life</p>
+            <h2 class="display" id="app-title">Easy to use, <em>even half asleep.</em></h2>
+          </div>
+          <ul class="feats">
+            <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10 18h4"/></svg><b>One tap from the Lock Screen</b><span>Widgets, Control Centre and a Live Activity. No need to unlock.</span></li>
+            <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"/></svg><b>Plays until you stop it</b><span>The music loops without a sudden silence. A timer if you want one.</span></li>
+            <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10v4M9 7v10M13 4v16M17 8v8M21 11v2"/></svg><b>Less voice or More voice</b><span>A few whispered words, or a few more in the first minutes.</span></li>
+            <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.6"/><path d="M3 20c.6-3.6 3-5.6 6-5.6s5.4 2 6 5.6M15 14.6c2.6 0 4.6 1.6 5.2 4.6"/></svg><b>The other parent’s voice</b><span>Invite them to the family. They record their own voice, included in Premium.</span></li>
+            <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9.5a14 14 0 0 1 19 0M6 13a9 9 0 0 1 12 0M9.5 16.5a4 4 0 0 1 5 0"/><path d="M3 3l18 18"/></svg><b>Plays offline</b><span>Saved on your iPhone, for the car, the pram or a plane.</span></li>
+            <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg><b>Voice memory</b><span>See how many times your voice has comforted your child.</span></li>
           </ul>
         </div>
-        <div class="script">
-          <p class="eyebrow">We’ll guide you – just read along</p>
-          <p class="lines" id="lines">Hi, little one.<br>Everything is calm and quiet.<br>Breathe in slowly, and out.<br>Rest well, my little star.</p>
-          <div class="rec"><i aria-hidden="true"></i><span>Speak gently and naturally – Stellina listens and learns.</span></div>
+      </div>
+    </section>
+
+    <section class="band band-panel" aria-labelledby="compare-title">
+      <div class="wrap">
+        <div class="head center reveal">
+          <p class="eyebrow">What makes it different</p>
+          <h2 class="display" id="compare-title">Not another <em>sound machine.</em></h2>
+        </div>
+        <div class="vs">
+          <div class="vs-col them reveal">
+            <p class="vs-title">Typical sleep sounds</p>
+            <dl>
+              <div><dt>Voice</dt><dd>A stranger, or none</dd></div>
+              <div><dt>Words</dt><dd>Stories, or nothing</dd></div>
+              <div><dt>Music</dt><dd>White noise and playlists</dd></div>
+              <div><dt>Moments</dt><dd>One mode for everything</dd></div>
+              <div><dt>Family</dt><dd>One voice, if any</dd></div>
+            </dl>
+          </div>
+          <div class="vs-col us reveal">
+            <p class="vs-title"><img src="img/app-icon.webp" width="22" height="22" alt="">Stellina</p>
+            <dl>
+              <div><dt>Voice</dt><dd>Your own</dd></div>
+              <div><dt>Words</dt><dd>Short, loving sentences written for sleep</dd></div>
+              <div><dt>Music</dt><dd>Original, composed for sleep</dd></div>
+              <div><dt>Moments</dt><dd>Bedtime, Nap and Comfort</dd></div>
+              <div><dt>Family</dt><dd>The other parent records their own voice</dd></div>
+            </dl>
+          </div>
         </div>
       </div>
     </section>
 
-
-    <section class="band" id="why-your-voice" aria-labelledby="why-title" style="padding-top:0">
+    <section class="band" id="why-your-voice" aria-labelledby="why-title">
       <div class="wrap science">
-        <div class="head">
+        <div class="head reveal">
           <p class="eyebrow">Why your voice</p>
           <h2 class="display" id="why-title">The first sound they ever <em>loved.</em></h2>
-          <p class="lede">Long before they know your face, they know your voice. Stellina is built on that bond – and on the oldest sleep advice there is: the same calm ritual, every time.</p>
+          <p class="lede">Long before they know your face, they know your voice. Stellina is built on that bond, and on the oldest sleep advice there is: the same calm ritual, every time.</p>
         </div>
         <div class="facts">
-          <div><b>Recognised from birth</b><p>Within days of birth, newborns recognise their mother’s voice and prefer it to a stranger’s (<a href="https://pubmed.ncbi.nlm.nih.gov/7375928/" rel="noopener">DeCasper &amp; Fifer, Science, 1980</a>).</p></div>
-          <div><b>Routine is the foundation</b><p>Health services recommend a calm, predictable bedtime routine – dim lights, quiet voices, a lullaby or story (<a href="https://www.nhs.uk/baby/caring-for-a-newborn/helping-your-baby-to-sleep/" rel="noopener">NHS</a>, <a href="https://www.helsenorge.no/barn/sovn-hos-barn/" rel="noopener">Helsenorge</a>).</p></div>
-          <div><b>One theme, every time</b><p>Every Stellina universe opens with the same signature theme on felt piano and music box – a familiar signal that it is time to rest.</p></div>
+          <div class="reveal"><b>Recognised from birth</b><p>Within days of birth, newborns recognise their mother’s voice and prefer it to a stranger’s (<a href="https://pubmed.ncbi.nlm.nih.gov/7375928/" rel="noopener">DeCasper &amp; Fifer, Science, 1980</a>).</p></div>
+          <div class="reveal"><b>Routine is the foundation</b><p>Health services recommend a calm, predictable bedtime routine with dim lights and quiet voices (<a href="https://www.nhs.uk/baby/caring-for-a-newborn/helping-your-baby-to-sleep/" rel="noopener">NHS</a>, <a href="https://www.helsenorge.no/barn/sovn-hos-barn/" rel="noopener">Helsenorge</a>).</p></div>
+          <div class="reveal"><b>One theme, every time</b><p>Every Stellina universe opens with the same signature theme on felt piano and music box, a familiar signal that it is time to rest.</p></div>
         </div>
       </div>
     </section>
 
-    <section class="band" id="universes" aria-labelledby="uni-title">
+    <section class="band band-gold pricing" id="pricing" aria-labelledby="price-title">
       <div class="wrap">
-        <div class="head">
-          <p class="eyebrow">Three sleep universes</p>
-          <h2 class="display" id="uni-title">One for every moment of the day.</h2>
-        </div>
-        <img class="worlds" src="img/three-worlds.webp" width="1800" height="800" alt="The three Stellina universes: a warm sun, a crescent moon and a violet planet above soft clouds, joined by a line of stars" loading="lazy">
-        <div class="universes">
-          <article class="uni uni--night">
-            <div class="sky"><img src="img/universe-bedtime-v2.webp" width="700" height="949" alt="Bedtime: a crescent moon above soft clouds" loading="lazy"></div>
-            <div class="txt"><span class="chip">Evening</span><h3><a href="bedtime/" style="color:inherit;text-decoration:none">Bedtime</a></h3><p>Calm words and music that make evenings predictable and safe. <a href="bedtime/" style="color:var(--star)">Read more</a></p></div>
-          </article>
-          <article class="uni uni--nap">
-            <div class="sky"><img src="img/universe-nap-v2.webp" width="700" height="949" alt="A warm sun glowing over golden clouds" loading="lazy"></div>
-            <div class="txt"><span class="chip">Daytime</span><h3><a href="nap/" style="color:inherit;text-decoration:none">Nap</a></h3><p>Warm, soft sound for rest in the middle of the day. <a href="nap/" style="color:var(--universe-nap)">Read more</a></p></div>
-          </article>
-          <article class="uni uni--comfort">
-            <div class="sky"><img src="img/universe-comfort-v2.webp" width="700" height="1003" alt="A violet planet in a starry purple sky" loading="lazy"></div>
-            <div class="txt"><span class="chip">Any time</span><h3><a href="comfort/" style="color:inherit;text-decoration:none">Comfort</a></h3><p>Short and quiet, for the moments your child needs you close. <a href="comfort/" style="color:var(--universe-comfort)">Read more</a></p></div>
-          </article>
-        </div>
-        <p class="music">All music is original and composed for sleep: one recognisable Stellina theme on felt piano and music box, carried through all three universes.</p>
-      </div>
-    </section>
-
-
-    <section class="band" id="in-the-app" aria-labelledby="app-title" style="padding-top:0">
-      <div class="wrap">
-        <div class="head">
-          <p class="eyebrow">In the app</p>
-          <h2 class="display" id="app-title">Calm to use, even half asleep.</h2>
-          <p class="lede" style="margin-top:16px">Your voice is one tap away on the Lock Screen, and Premium is one simple choice.</p>
-        </div>
-        <div class="shots">
-          <figure><div class="phone shot"><img src="img/app-lockscreen.webp" width="640" height="1391" alt="Stellina playing Nap from the Lock Screen widget" loading="lazy"></div><figcaption><b>Straight from the Lock Screen</b>Start your voice with one tap, without unlocking your phone.</figcaption></figure>
-          <figure><div class="phone shot"><img src="img/app-premium.webp" width="640" height="1387" alt="Stellina Premium: €79.99 a year or €14.99 a month" loading="lazy"></div><figcaption><b>One simple choice</b>Seven days free, then yearly or monthly. Cancel at any time.</figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="band" aria-labelledby="compare-title" style="padding-top:0">
-      <div class="wrap">
-        <div class="head">
-          <p class="eyebrow">What makes it different</p>
-          <h2 class="display" id="compare-title">Not another sound machine.</h2>
-        </div>
-        <div class="compare-wrap">
-          <table class="compare">
-            <thead><tr><th scope="col"></th><th scope="col">Typical sleep sounds</th><th scope="col" class="us">Stellina</th></tr></thead>
-            <tbody>
-              <tr><td>The voice</td><td class="them">A narrator, or none at all</td><td class="us">Yours – learned from one minute of reading aloud</td></tr>
-              <tr><td>The words</td><td class="them">Stories read by a stranger, or nothing</td><td class="us">Calm, reassuring words written for sleep, in your voice</td></tr>
-              <tr><td>The music</td><td class="them">White noise or playlists</td><td class="us">Original compositions for sleep, one signature theme</td></tr>
-              <tr><td>The moment</td><td class="them">One mode</td><td class="us">Bedtime, Nap and Comfort, each with its own length and mood</td></tr>
-              <tr><td>Who it helps</td><td class="them">The child</td><td class="us">The whole family, grandparents and babysitters too</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <section class="band memory" aria-labelledby="mem-title">
-      <div class="wrap">
-        <div>
-          <p class="eyebrow">Voice memory</p>
-          <h2 class="display" id="mem-title" style="margin-top:12px">See how often your voice has been there.</h2>
-          <p class="lede" style="margin-top:20px">Every bedtime, nap and moment of comfort is counted – a small, quiet record of the evenings you have shared.</p>
-        </div>
-        <div class="memcard">
-          <img class="membg" src="img/voice-memory.webp" width="1600" height="657" alt="" loading="lazy">
-          <p class="eyebrow" style="position:relative">Together so far</p>
-          <div class="count">96 <small>moments</small></div>
-          <p class="q">Your voice has comforted Elliot 96 times.</p>
-          <div class="tally">
-            <div><b>61</b><span>Bedtimes</span></div>
-            <div><b>23</b><span>Naps</span></div>
-            <div><b>12</b><span>Comfort moments</span></div>
-          </div>
-          <p class="example">Example from the app.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="band pricing" id="pricing" aria-labelledby="price-title">
-      <div class="wrap">
-        <div>
+        <div class="head center reveal">
           <p class="eyebrow">Pricing</p>
-          <h2 class="display" id="price-title" style="margin-top:12px">When they sleep, everyone sleeps.</h2>
-          <p class="lede" style="margin-top:20px">One decision for the whole year. Try everything free for seven days, and cancel at any time.</p>
-          <div class="trial">
-            <div><b>Day 1</b><span>Hear your own voice in your child’s universe.</span></div>
-            <div><b>Days 1–7</b><span>Everything is included.</span></div>
-            <div><b>Day 7</b><span>Keep Premium, or cancel in your Apple ID settings.</span></div>
-          </div>
+          <h2 class="display" id="price-title">When they sleep, <em>everyone sleeps.</em></h2>
+          <p class="lede">The first evening of Bedtime is free. Then try everything free for seven days, and cancel at any time.</p>
         </div>
-        <div>
-          <div class="plans">
+        <div class="cur reveal" role="radiogroup" aria-label="Show prices in">
+          <button type="button" role="radio" data-c="EUR" aria-checked="true">€ EUR</button>
+          <button type="button" role="radio" data-c="GBP" aria-checked="false">£ GBP</button>
+          <button type="button" role="radio" data-c="NOK" aria-checked="false">NOK</button>
+          <button type="button" role="radio" data-c="SEK" aria-checked="false">SEK</button>
+          <button type="button" role="radio" data-c="DKK" aria-checked="false">DKK</button>
+          <button type="button" role="radio" data-c="AUD" aria-checked="false">A$ AUD</button>
+        </div>
+        <div class="price-grid">
+          <div class="plans reveal">
             <div class="plan best">
-              <span class="badge"><svg width="10" height="10" aria-hidden="true"><use href="#s4"/></svg>Best value</span>
-              <span class="tag">6 months free*</span>
+              <span class="badge"><svg width="10" height="10" aria-hidden="true"><use href="#s4"/></svg>Most chosen</span>
+              <span class="tag" id="p-save">Save 56%</span>
               <span class="nm">Yearly</span>
-              <span class="pr">€79.99 <small>/ year</small></span>
-              <span class="nt">About €0.22 a day, for a whole year.</span>
+              <span class="pr"><span id="p-year">€79.99</span> <small>/ year</small></span>
+              <span class="nt" id="p-day">About €0.22 a day.</span>
             </div>
             <div class="plan">
               <span class="nm">Monthly</span>
-              <span class="pr">€14.99 <small>/ month</small></span>
+              <span class="pr"><span id="p-month">€14.99</span> <small>/ month</small></span>
               <span class="nt">Billed monthly. Cancel at any time.</span>
             </div>
-            <a class="btn btn-primary appstore" href="#" style="margin-top:8px">7 days free · coming soon</a>
+            <a class="btn btn-primary appstore" href="#" style="margin-top:8px"><span>Try Premium free for 7 days</span></a>
+            <p class="fine" id="p-note">Prices in euro. The App Store always shows the price for your country.</p>
           </div>
-          <p class="fine">* Compared with twelve months of the monthly plan. Prices in EUR; the App Store shows the price for your country. Without a subscription you can still play the short First evening preview in your voice.</p>
+          <div class="reveal">
+            <table class="fp">
+              <thead><tr><th scope="col"></th><th scope="col">Free</th><th scope="col" class="pm">Premium</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Bedtime in your voice</th><td>First evening</td><td class="pm">✓</td></tr>
+                <tr><th scope="row">Nap</th><td>–</td><td class="pm">✓</td></tr>
+                <tr><th scope="row">Comfort</th><td>–</td><td class="pm">✓</td></tr>
+                <tr><th scope="row">The other parent’s voice</th><td>–</td><td class="pm">✓</td></tr>
+                <tr><th scope="row">Voice memory</th><td>–</td><td class="pm">✓</td></tr>
+              </tbody>
+            </table>
+            <div class="trial">
+              <div><b>Day 1</b><span>Full access to everything, free.</span></div>
+              <div><b>Day 5</b><span>We remind you, if notifications are on.</span></div>
+              <div><b>Day 7</b><span>Premium continues, unless you cancel.</span></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="band" aria-labelledby="trust-title" style="padding-top:0">
+    <section class="band" aria-labelledby="trust-title">
       <div class="wrap">
-        <div class="head">
+        <div class="head reveal">
           <p class="eyebrow">Privacy</p>
           <h2 class="display" id="trust-title">Your voice is safe with us.</h2>
         </div>
         <div class="trust">
-          <div class="tcard"><span class="ticon"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><h3>Encrypted</h3><p>Your recording is encrypted, used only to create your family’s words of comfort and never sold.</p></div>
-          <div class="tcard"><span class="ticon"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></span><h3>Stored in the EU</h3><p>Data about your child and family is stored on servers in the EU, under GDPR.</p></div>
-          <div class="tcard"><span class="ticon"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></span><h3>Yours to delete</h3><p>Delete your voice and everything in your account at any time, directly in the app.</p></div>
-          <div class="tcard"><span class="ticon"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Made for parents</h3><p>The app is made for you, about your child. It is not a screen for your child to use.</p></div>
+          <div class="tcard reveal"><span class="ticon"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><h3>Encrypted</h3><p>Your recording is encrypted and used only to create your voice for your child. Never sold.</p></div>
+          <div class="tcard reveal"><span class="ticon"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></span><h3>Stored in the EU</h3><p>Your recording and your child’s details are stored in the EU, under GDPR.</p></div>
+          <div class="tcard reveal"><span class="ticon"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></span><h3>Yours to delete</h3><p>Delete your voice and everything in your account at any time, directly in the app.</p></div>
+          <div class="tcard reveal"><span class="ticon"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Made for parents</h3><p>The app is used by you. Your child listens and never needs to look at a screen.</p></div>
         </div>
         <a class="guide-link" href="privacy/">Read our privacy policy →</a>
       </div>
     </section>
 
-    <section class="band" id="faq" aria-labelledby="faq-title" style="padding-top:0">
+    <section class="band band-panel" id="faq" aria-labelledby="faq-title">
       <div class="wrap faq">
         <div class="head">
           <p class="eyebrow">Questions</p>
@@ -689,7 +872,7 @@
           </details>
           <details>
             <summary>How does Stellina use my voice?</summary>
-            <p>You read a short text aloud, in less than a minute. Stellina uses AI to create short, calm sentences in your voice, laid over the music. Every word is written by Stellina, so your voice only ever says what is meant for sleep. Your voice is used only for your family. It is never sold, never used for advertising and never used to train AI models.</p>
+            <p>You read an ordinary evening text aloud for about a minute. Stellina uses AI to create short, calm sentences in your voice, laid over the music. Every word is written by Stellina, so your voice only ever says what is meant for sleep. Your voice is used only for your family. It is never sold, never used for advertising and never used to train AI models.</p>
           </details>
           <details>
             <summary>What is the difference between Bedtime, Nap and Comfort?</summary>
@@ -701,7 +884,7 @@
           </details>
           <details>
             <summary>Which devices does Stellina work on?</summary>
-            <p>Stellina is for iPhone with iOS 18 or later. Versions for other phones are on the way.</p>
+            <p>Stellina is for iPhone with iOS 17 or later.</p>
           </details>
           <details>
             <summary>Is my child’s data safe?</summary>
@@ -837,5 +1020,97 @@
 
 
 <script>document.querySelectorAll('.burger').forEach(function (b) { var n = b.closest('.nav'); b.addEventListener('click', function () { b.setAttribute('aria-expanded', n.classList.toggle('open')); }); n.querySelectorAll('.nav-links a').forEach(function (a) { a.addEventListener('click', function () { n.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); }); }); });</script>
+<canvas id="glitter" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;z-index:2;pointer-events:none"></canvas>
+<script>
+(function () {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Scroll reveal
+  var els = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+    els.forEach(function (el) { io.observe(el); });
+  } else { els.forEach(function (el) { el.classList.add('in'); }); }
+
+  // What they hear: universe tabs
+  var tabs = document.querySelectorAll('.tabs button');
+  tabs.forEach(function (b) {
+    b.addEventListener('click', function () {
+      tabs.forEach(function (x) { x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+      document.querySelectorAll('.said').forEach(function (l) {
+        var on = l.dataset.u === b.dataset.u; l.hidden = !on;
+        if (on) { l.querySelectorAll('li').forEach(function (li) { li.style.animation = 'none'; li.offsetHeight; li.style.animation = ''; }); }
+      });
+    });
+  });
+
+  // Currency selector: the same prices as in the App Store
+  var P = {
+    EUR: { y: '€79.99', m: '€14.99', s: 56, d: 'About €0.22 a day.', n: 'Prices in euro.' },
+    GBP: { y: '£69.99', m: '£12.99', s: 55, d: 'About £0.19 a day.', n: 'Prices for the United Kingdom.' },
+    NOK: { y: '899 kr', m: '149 kr', s: 50, d: 'Under 2.50 kr a day.', n: 'Prices for Norway.' },
+    SEK: { y: '899 kr', m: '149 kr', s: 50, d: 'Under 2.50 kr a day.', n: 'Prices for Sweden.' },
+    DKK: { y: '579 kr', m: '99 kr', s: 51, d: 'Under 1.60 kr a day.', n: 'Prices for Denmark.' },
+    AUD: { y: 'A$99.99', m: 'A$19.99', s: 58, d: 'About A$0.27 a day.', n: 'Prices for Australia.' }
+  };
+  var btns = document.querySelectorAll('.cur button');
+  function setCur(c, animate) {
+    var p = P[c]; if (!p) return;
+    btns.forEach(function (b) { b.setAttribute('aria-checked', b.dataset.c === c ? 'true' : 'false'); });
+    var ids = ['p-year', 'p-month'];
+    function apply() {
+      document.getElementById('p-year').textContent = p.y;
+      document.getElementById('p-month').textContent = p.m;
+      document.getElementById('p-save').textContent = 'Save ' + p.s + '%';
+      document.getElementById('p-day').textContent = p.d;
+      document.getElementById('p-note').textContent = p.n + ' The App Store always shows the price for your country.';
+      ids.forEach(function (i) { document.getElementById(i).style.opacity = 1; });
+    }
+    if (animate && !reduce) { ids.forEach(function (i) { document.getElementById(i).style.opacity = 0; }); setTimeout(apply, 180); } else apply();
+  }
+  btns.forEach(function (b) { b.addEventListener('click', function () { setCur(b.dataset.c, true); try { localStorage.setItem('stellina-cur', b.dataset.c); } catch (e) {} }); });
+  var saved = null; try { saved = localStorage.getItem('stellina-cur'); } catch (e) {}
+  var lang = (navigator.language || '').toLowerCase();
+  var guess = /^(nb|nn|no)/.test(lang) ? 'NOK' : /^sv/.test(lang) ? 'SEK' : /^da/.test(lang) ? 'DKK' : lang === 'en-gb' ? 'GBP' : lang === 'en-au' ? 'AUD' : 'EUR';
+  setCur(saved || guess, false);
+
+  // Glitter: shooting stars, and gold dust that follows the pointer
+  if (reduce) return;
+  var c = document.getElementById('glitter'), x = c.getContext('2d'), W, H, dpr = Math.min(window.devicePixelRatio || 1, 2), dust = [], shots = [], last = 0;
+  function size() { W = innerWidth; H = innerHeight; c.width = W * dpr; c.height = H * dpr; x.setTransform(dpr, 0, 0, dpr, 0, 0); }
+  size(); addEventListener('resize', size);
+  addEventListener('pointermove', function (e) {
+    var now = performance.now(); if (now - last < 28) return; last = now;
+    dust.push({ x: e.clientX, y: e.clientY, vx: (Math.random() - .5) * .6, vy: Math.random() * .5 + .2, r: Math.random() * 1.6 + .6, life: 1 });
+    if (dust.length > 60) dust.shift();
+  }, { passive: true });
+  function shoot() {
+    shots.push({ x: Math.random() * W * .7 + W * .2, y: Math.random() * H * .35, vx: -(Math.random() * 4 + 6), vy: Math.random() * 2 + 2.5, life: 1 });
+    setTimeout(shoot, 4500 + Math.random() * 6000);
+  }
+  setTimeout(shoot, 1800);
+  function frame() {
+    x.clearRect(0, 0, W, H);
+    for (var i = dust.length - 1; i >= 0; i--) {
+      var d = dust[i]; d.x += d.vx; d.y += d.vy; d.life -= .018;
+      if (d.life <= 0) { dust.splice(i, 1); continue; }
+      x.globalAlpha = d.life * .9; x.fillStyle = '#f4d27a';
+      x.beginPath(); x.arc(d.x, d.y, d.r, 0, 6.2832); x.fill();
+      if (d.r > 1.6) { x.globalAlpha = d.life * .5; x.fillRect(d.x - d.r * 3, d.y - .35, d.r * 6, .7); x.fillRect(d.x - .35, d.y - d.r * 3, .7, d.r * 6); }
+    }
+    for (var j = shots.length - 1; j >= 0; j--) {
+      var s = shots[j]; s.x += s.vx; s.y += s.vy; s.life -= .012;
+      if (s.life <= 0) { shots.splice(j, 1); continue; }
+      var g = x.createLinearGradient(s.x, s.y, s.x - s.vx * 14, s.y - s.vy * 14);
+      g.addColorStop(0, 'rgba(255,240,200,' + s.life + ')'); g.addColorStop(1, 'rgba(244,210,122,0)');
+      x.globalAlpha = 1; x.strokeStyle = g; x.lineWidth = 1.4; x.beginPath(); x.moveTo(s.x, s.y); x.lineTo(s.x - s.vx * 14, s.y - s.vy * 14); x.stroke();
+      x.fillStyle = 'rgba(255,248,225,' + s.life + ')'; x.beginPath(); x.arc(s.x, s.y, 1.5, 0, 6.2832); x.fill();
+    }
+    x.globalAlpha = 1;
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
 </body>
 </html>
