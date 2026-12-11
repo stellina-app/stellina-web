@@ -5,6 +5,7 @@
 Key facts:
 - Stellina is not a story app and does not read bedtime stories. The words are fixed sentences written by Stellina, whispered and placed in the quiet parts of the music. Parents can choose a pet name and what the child calls them from fixed lists, but cannot type their own text.
 - All music is original and composed for children's sleep, with one recognisable Stellina theme on felt piano and music box. It loops seamlessly, with an optional timer.
+- Short excerpts of the music are on Spotify (artist Stellina Sleep, album "Baby & Toddler Sleep Music: Bedtime, Nap & Comfort"): https://open.spotify.com/album/0dxegd2YJZLg8s9Z4xKTtX. The full universes are only in the app.
 - The other parent, grandparents and caregivers can join the family and record their own voice. A second parent's voice is included in Premium.
 - Plays offline. Lock Screen and Home Screen widgets, Control Centre and Live Activity.
 - The voice recording is encrypted, stored in the EU and used only for the family. It is never sold, never used for advertising and never used to train AI models. It can be deleted at any time in the app.
