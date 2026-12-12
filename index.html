@@ -10,6 +10,11 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://stellina.app/">
 <link rel="alternate" hreflang="en" href="https://stellina.app/">
+<link rel="alternate" hreflang="nb" href="https://stellina.app/no/">
+<link rel="alternate" hreflang="da" href="https://stellina.app/da/">
+<link rel="alternate" hreflang="sv" href="https://stellina.app/sv/">
+<link rel="alternate" hreflang="de" href="https://stellina.app/de/">
+<link rel="alternate" hreflang="it" href="https://stellina.app/it/">
 <link rel="alternate" hreflang="x-default" href="https://stellina.app/">
 <meta name="theme-color" content="#050b1f">
 <meta name="color-scheme" content="dark">
@@ -548,6 +553,7 @@
   .statement { background: linear-gradient(90deg, rgba(53,96,240,.06), rgba(53,96,240,.16), rgba(53,96,240,.06)); }
   .wh1 { top: 37%; left: -36%; } .wh2 { top: 56%; right: -32%; } .wh3 { top: 80%; left: -30%; }
 </style>
+<style>.lang{position:relative;margin-right:.5rem}.lang summary{list-style:none;cursor:pointer;font:500 .78rem/1 Inter,system-ui,sans-serif;letter-spacing:.08em;color:#f1efe7;padding:.55rem .7rem;border:1px solid rgba(241,239,231,.25);border-radius:999px}.lang summary::-webkit-details-marker{display:none}.lang ul{position:absolute;right:0;top:calc(100% + .4rem);margin:0;padding:.4rem;list-style:none;background:#0b1530;border:1px solid rgba(244,210,122,.3);border-radius:14px;min-width:9rem;z-index:50}.lang a{display:block;padding:.5rem .75rem;border-radius:10px;color:#f1efe7;text-decoration:none;font-size:.9rem}.lang a:hover,.lang a[aria-current]{background:rgba(244,210,122,.12);color:#f4d27a}</style>
 </head>
 <body>
 <canvas id="sky" aria-hidden="true"></canvas>
@@ -571,7 +577,7 @@
         <a href="about/">Our story</a>
         <a href="support/">Support</a>
       </nav>
-      <div class="nav-actions">
+      <div class="nav-actions"><details class="lang"><summary aria-label="Language">EN</summary><ul><li><a href="/" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="/no/" hreflang="nb" lang="nb">Norsk</a></li><li><a href="/da/" hreflang="da" lang="da">Dansk</a></li><li><a href="/sv/" hreflang="sv" lang="sv">Svenska</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li></ul></details>
         <a class="btn btn-primary btn-sm appstore" href="#download">Coming soon</a><button class="burger" type="button" aria-label="Menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
       </div>
     </div>
@@ -1070,7 +1076,7 @@
   }
   btns.forEach(function (b) { b.addEventListener('click', function () { setCur(b.dataset.c, true); try { localStorage.setItem('stellina-cur', b.dataset.c); } catch (e) {} }); });
   var saved = null; try { saved = localStorage.getItem('stellina-cur'); } catch (e) {}
-  var lang = (navigator.language || '').toLowerCase();
+  var lang = (document.documentElement.lang !== 'en-GB' ? document.documentElement.lang : (navigator.language || '')).toLowerCase();
   var guess = /^(nb|nn|no)/.test(lang) ? 'NOK' : /^sv/.test(lang) ? 'SEK' : /^da/.test(lang) ? 'DKK' : lang === 'en-gb' ? 'GBP' : lang === 'en-au' ? 'AUD' : 'EUR';
   setCur(saved || guess, false);
 
