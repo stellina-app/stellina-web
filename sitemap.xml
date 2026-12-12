@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://stellina.app/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://stellina.app/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://stellina.app/faq/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://stellina.app/bedtime/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://stellina.app/nap/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://stellina.app/comfort/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://stellina.app/about/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://stellina.app/about/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://stellina.app/terms/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://stellina.app/privacy/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://stellina.app/disclaimer/</loc><lastmod>2026-12-04</lastmod></url>
@@ -15,4 +15,9 @@
   <url><loc>https://stellina.app/no/personvern/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://stellina.app/no/ansvarsfraskrivelse/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://stellina.app/no/widget/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://stellina.app/no/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://stellina.app/da/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://stellina.app/sv/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://stellina.app/de/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://stellina.app/it/</loc><lastmod>2026-12-12</lastmod></url>
 </urlset>
