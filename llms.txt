@@ -20,6 +20,8 @@ Key facts:
 - [Bedtime](https://stellina.app/bedtime/): the evening universe
 - [Nap](https://stellina.app/nap/): the daytime universe
 - [Comfort](https://stellina.app/comfort/): for the moments a child wakes and needs a parent close
+- [How to help your baby fall asleep](https://stellina.app/guides/baby-sleep/): a calm evening routine in steps, naps, waking, safe sleep and when to ask a health visitor
+- [Slik får du babyen til å sove](https://stellina.app/no/guider/babyen-sove/): the same guide written in Norwegian for Norwegian parents, pointing to Helsenorge and helsestasjonen
 - [Our story](https://stellina.app/about/): why Stellina was founded, and who is behind it
 - [Support](https://stellina.app/support/): help and contact
 - [Add Stellina to the Lock Screen](https://stellina.app/widget/)
