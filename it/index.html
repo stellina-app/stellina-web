@@ -525,6 +525,18 @@
   .fp tr:last-child th, .fp tr:last-child td { border-bottom: 0; }
   .trial { margin-top: var(--space-4); }
 
+  /* per-day prices */
+  .pd-row { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); }
+  .pd-l { display: grid; gap: 6px; }
+  .plan .nm { color: var(--ink); font-size: 17px; font-weight: 500; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .save { padding: 4px 9px; border-radius: 999px; border: 1px solid rgba(244, 210, 122, .45); color: var(--star); font-size: 10.5px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+  .bill { color: var(--ink-muted); font-size: 14px; font-variant-numeric: tabular-nums; }
+  .pd-r { display: grid; justify-items: end; line-height: 1; text-align: right; }
+  .pdv { font-family: var(--font-display); font-size: clamp(34px, 4vw, 42px); color: var(--ink); font-variant-numeric: tabular-nums; transition: opacity .25s ease; }
+  .plan.best .pdv { color: var(--star); text-shadow: 0 0 24px rgba(244, 210, 122, .25); }
+  .pdu { margin-top: 6px; color: var(--ink-faint); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
+  .plan:not(.best) { opacity: .92; }
+
   /* scroll reveal */
   .js .reveal { opacity: 0; transform: translateY(22px); transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); }
   .js .reveal.in { opacity: 1; transform: none; }
@@ -813,15 +825,22 @@
           <div class="plans reveal">
             <div class="plan best">
               <span class="badge"><svg width="10" height="10" aria-hidden="true"><use href="#s4"/></svg>Il più scelto</span>
-              <span class="tag" id="p-save">Risparmi il 56%</span>
-              <span class="nm">Annuale</span>
-              <span class="pr"><span id="p-year">79,99 €</span> <small>/ anno</small></span>
-              <span class="nt" id="p-day">Circa 0,22 € al giorno.</span>
+              <div class="pd-row">
+                <div class="pd-l">
+                  <span class="nm">Annuale <span class="save" id="p-save">Risparmi il 56%</span></span>
+                  <span class="bill"><span id="p-year">79,99 €</span> una volta l’anno</span>
+                </div>
+                <div class="pd-r"><span class="pdv" id="p-yd">0,22 €</span><span class="pdu">al giorno</span></div>
+              </div>
             </div>
             <div class="plan">
-              <span class="nm">Mensile</span>
-              <span class="pr"><span id="p-month">14,99 €</span> <small>/ mese</small></span>
-              <span class="nt">Si paga ogni mese. Disdici quando vuoi.</span>
+              <div class="pd-row">
+                <div class="pd-l">
+                  <span class="nm">Mensile</span>
+                  <span class="bill"><span id="p-month">14,99 €</span> ogni mese</span>
+                </div>
+                <div class="pd-r"><span class="pdv" id="p-md">0,49 €</span><span class="pdu">al giorno</span></div>
+              </div>
             </div>
             <a class="btn btn-primary appstore" href="https://apps.apple.com/app/apple-store/id6759265812?pt=128560212&amp;ct=web-it&amp;mt=8" style="margin-top:8px"><span>Prova 7 giorni gratis</span></a>
             <p class="fine" id="p-note">Prezzi in euro. Sull’App Store vedi sempre il prezzo del tuo Paese.</p>
@@ -1055,23 +1074,24 @@
 
   // Currency selector: the same prices as in the App Store
   var P = {
-    EUR: { y: '79,99 €', m: '14,99 €', s: 56, d: 'Circa 0,22 € al giorno.', n: 'Prezzi in euro.' },
-    GBP: { y: '69,99 £', m: '12,99 £', s: 55, d: 'Circa 0,19 £ al giorno.', n: 'Prezzi per il Regno Unito.' },
-    NOK: { y: '899 kr', m: '149 kr', s: 50, d: 'Meno di 2,50 kr al giorno.', n: 'Prezzi per la Norvegia.' },
-    SEK: { y: '899 kr', m: '149 kr', s: 50, d: 'Meno di 2,50 kr al giorno.', n: 'Prezzi per la Svezia.' },
-    DKK: { y: '579 kr', m: '99 kr', s: 51, d: 'Meno di 1,60 kr al giorno.', n: 'Prezzi per la Danimarca.' },
-    AUD: { y: '99,99 A$', m: '19,99 A$', s: 58, d: 'Circa 0,27 A$ al giorno.', n: 'Prezzi per l’Australia.' }
+    EUR: { y: '79,99 €', m: '14,99 €', s: 56, yd: '0,22 €', md: '0,49 €', n: 'Prezzi in euro.' },
+    GBP: { y: '69,99 £', m: '12,99 £', s: 55, yd: '0,19 £', md: '0,43 £', n: 'Prezzi per il Regno Unito.' },
+    NOK: { y: '899 kr', m: '149 kr', s: 50, yd: '2,46 kr', md: '4,90 kr', n: 'Prezzi per la Norvegia.' },
+    SEK: { y: '899 kr', m: '149 kr', s: 50, yd: '2,46 kr', md: '4,90 kr', n: 'Prezzi per la Svezia.' },
+    DKK: { y: '579 kr', m: '99 kr', s: 51, yd: '1,59 kr', md: '3,26 kr', n: 'Prezzi per la Danimarca.' },
+    AUD: { y: '99,99 A$', m: '19,99 A$', s: 58, yd: '0,27 A$', md: '0,66 A$', n: 'Prezzi per l’Australia.' }
   };
   var btns = document.querySelectorAll('.cur button');
   function setCur(c, animate) {
     var p = P[c]; if (!p) return;
     btns.forEach(function (b) { b.setAttribute('aria-checked', b.dataset.c === c ? 'true' : 'false'); });
-    var ids = ['p-year', 'p-month'];
+    var ids = ['p-year', 'p-month', 'p-yd', 'p-md'];
     function apply() {
       document.getElementById('p-year').textContent = p.y;
       document.getElementById('p-month').textContent = p.m;
       document.getElementById('p-save').textContent = 'Risparmi il ' + p.s + '%';
-      document.getElementById('p-day').textContent = p.d;
+      document.getElementById('p-yd').textContent = p.yd;
+      document.getElementById('p-md').textContent = p.md;
       document.getElementById('p-note').textContent = p.n + ' Sull’App Store vedi sempre il prezzo del tuo Paese.';
       ids.forEach(function (i) { document.getElementById(i).style.opacity = 1; });
     }
